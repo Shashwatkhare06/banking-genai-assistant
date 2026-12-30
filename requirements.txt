@@ -1,0 +1,10 @@
+
+streamlit
+groq
+python-dotenv
+chromadb
+pypdf
+reportlab
+langchain-text-splitters
+langchain-huggingface
+sentence-transformers
